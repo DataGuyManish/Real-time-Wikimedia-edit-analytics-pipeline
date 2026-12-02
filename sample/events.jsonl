@@ -1,0 +1,9 @@
+{"meta": {"id": "sample-1", "dt": "2026-12-01T10:00:01Z", "domain": "example.org"}, "type": "edit", "wiki": "enwiki", "title": "Sample page 1", "user": "sample_user_1", "bot": false, "namespace": 0, "length": {"old": 100, "new": 101}}
+{"meta": {"id": "sample-2", "dt": "2026-12-01T10:00:02Z", "domain": "example.org"}, "type": "edit", "wiki": "enwiki", "title": "Sample page 2", "user": "sample_user_2", "bot": true, "namespace": 0, "length": {"old": 100, "new": 102}}
+{"meta": {"id": "sample-3", "dt": "2026-12-01T10:00:03Z", "domain": "example.org"}, "type": "edit", "wiki": "frwiki", "title": "Sample page 3", "user": "sample_user_0", "bot": false, "namespace": 0, "length": {"old": 100, "new": 103}}
+{"meta": {"id": "sample-4", "dt": "2026-12-01T10:00:04Z", "domain": "example.org"}, "type": "new", "wiki": "enwiki", "title": "Sample page 4", "user": "sample_user_1", "bot": false, "namespace": 0, "length": {"old": 100, "new": 104}}
+{"meta": {"id": "sample-5", "dt": "2026-12-01T10:00:05Z", "domain": "example.org"}, "type": "log", "wiki": "enwiki", "title": "Sample page 5", "user": "sample_user_2", "bot": false, "namespace": 0, "length": {"old": 100, "new": 105}}
+{"meta": {"id": "sample-1", "dt": "2026-12-01T10:00:01Z", "domain": "example.org"}, "type": "edit", "wiki": "enwiki", "title": "Sample page 1", "user": "sample_user_1", "bot": false, "namespace": 0, "length": {"old": 100, "new": 101}}
+this is not json
+{"meta": {"id": "sample-6", "dt": "not-a-time-6", "domain": "example.org"}, "type": "edit", "wiki": "enwiki", "title": "Sample page 6", "user": "sample_user_0", "bot": false, "namespace": 0, "length": {"old": 100, "new": 106}}
+{"meta": {"id": "sample-7", "dt": "2026-12-01T10:00:07Z", "domain": "canary"}, "type": "edit", "wiki": "enwiki", "title": "Sample page 7", "user": "sample_user_1", "bot": false, "namespace": 0, "length": {"old": 100, "new": 107}}

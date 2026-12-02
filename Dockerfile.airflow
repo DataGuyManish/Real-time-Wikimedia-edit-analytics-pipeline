@@ -1,0 +1,11 @@
+FROM apache/airflow:3.2.2-python3.12
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends openjdk-17-jre-headless procps \
+    && rm -rf /var/lib/apt/lists/* && mkdir -p /opt/pipeline && chown airflow /opt/pipeline
+USER airflow
+# Spark gets its own virtualenv so its libraries cannot clash with Airflow's.
+RUN python -m venv /opt/pipeline/venv \
+    && PIP_USER=false /opt/pipeline/venv/bin/pip install --no-cache-dir \
+       pyspark==4.1.1 delta-spark==4.3.1 psycopg2-binary==2.9.13
+COPY spark/ /opt/pipeline/spark/
+RUN cd /opt/pipeline/spark && /opt/pipeline/venv/bin/python -c "from common import build_spark; build_spark('warmup').stop()"
